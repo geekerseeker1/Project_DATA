@@ -1,0 +1,17 @@
+{
+    "input row count": 4,
+    "output row count": 3,
+    "empty rows removed": 1,
+    "duplicate rows removed": 0,
+    "rows with missing UMLS": 3,
+    "rows with missing label": 0,
+    "rows with missing section": 0,
+    "rows with missing setID": 0,
+    "rows with missing header_id": 0,
+    "rows with empty or short text": 1,
+    "valid row count": 0,
+    "invalid row count": 3,
+    "number of unique UMLS CUIs": 0,
+    "number of unique section IDs": 3,
+    "number of unique drug labels": 3
+}

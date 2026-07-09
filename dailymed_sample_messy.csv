@@ -1,0 +1,7 @@
+umls,label,labels,section,text,setID,header_id,subheader,classLabels,basisOfStrengths
+https://uts.nlm.nih.gov/uts/umls/concept/C4078312,Aspirin,"Pain Drug | Pain Drug | NSAID",https://dailymed.nlm.nih.gov/section/4279983e-2f1c-469f-b355-ef0c7063ceb3,"  Aspirin may interact with anticoagulants. 
+
+Use with caution.  ",https://dailymed.nlm.nih.gov/setid/12345,https://dailymed.nlm.nih.gov/header/34073-7,Warnings,"NSAID | Analgesic | NSAID",https://dailymed.nlm.nih.gov/basisOfStrength/ABC123
+https://uts.nlm.nih.gov/uts/umls/concept/C1234567,Warfarin,"Blood thinner | Blood thinner",https://dailymed.nlm.nih.gov/section/98765,"Avoid combined use with certain medications.",https://dailymed.nlm.nih.gov/setid/67890,https://dailymed.nlm.nih.gov/header/45678-9,Interaction,"Anticoagulant",https://dailymed.nlm.nih.gov/basisOfStrength/XYZ789
+,,,,,,,,,
+https://invalid-url,Bad Drug,"Drug | Drug",bad_section,"short",bad_set,bad_header,Test,"Class",bad_basis
